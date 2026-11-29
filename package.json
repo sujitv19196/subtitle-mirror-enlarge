@@ -3,6 +3,9 @@
   "version": "0.1.1",
   "type": "module",
   "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
   "license": "MIT",
   "bin": {
     "submirror": "src/server/cli.ts"
@@ -18,6 +21,7 @@
     "app:build": "cd app && tauri build"
   },
   "dependencies": {
+    "@submirror/subtitles": "workspace:*",
     "@ffprobe-installer/ffprobe": "^2.1.2",
     "ffmpeg-static": "^5.3.0",
     "qrcode": "^1.5.4"

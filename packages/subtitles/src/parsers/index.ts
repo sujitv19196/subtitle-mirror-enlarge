@@ -1,4 +1,3 @@
-import { extname } from "node:path";
 import type { SubEvent, SubFormat } from "../model.ts";
 import { parseAss } from "./ass.ts";
 import { parseSrt } from "./srt.ts";
@@ -11,7 +10,7 @@ const PARSERS: Record<SubFormat, (text: string) => SubEvent[]> = {
 };
 
 export function detectFormat(path: string, text: string): SubFormat | null {
-  const ext = extname(path).toLowerCase();
+  const ext = path.slice(path.lastIndexOf(".")).toLowerCase();
   if (ext === ".srt") return "srt";
   if (ext === ".vtt" || ext === ".webvtt") return "vtt";
   if (ext === ".ass" || ext === ".ssa") return "ass";

@@ -1,8 +1,6 @@
 import { describe, expect, test } from "bun:test";
-import { getTuner, parseSubtitles } from "../../src/server/subtitles/index.ts";
-import { classifyAnime } from "../../src/server/subtitles/tuners/anime.ts";
-import type { SubEvent } from "../../src/server/subtitles/model.ts";
-import { cuePlainText } from "../../src/shared/protocol.ts";
+import { cuePlainText, getTuner, parseSubtitles, type SubEvent } from "../src/index.ts";
+import { classifyAnime } from "../src/tuners/anime.ts";
 import { enc, FANSUB_ASS } from "./fixtures.ts";
 
 const ev = (over: Partial<SubEvent>): SubEvent => ({

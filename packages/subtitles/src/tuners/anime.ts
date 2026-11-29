@@ -1,4 +1,4 @@
-import type { CueKind } from "../../../shared/protocol.ts";
+import type { CueKind } from "../cue.ts";
 import type { RawCue, SubEvent, Tuner } from "../model.ts";
 
 export const SIGN_STYLE = /sign|title|typeset|^ts\b|screen|note|eyecatch|logo|preview|card|insert ?text/i;

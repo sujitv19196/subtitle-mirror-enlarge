@@ -1,4 +1,4 @@
-import type { Cue, Line, Run } from "../../shared/protocol.ts";
+import type { Cue, Line, Run } from "./cue.ts";
 import type { RawCue, SubEvent } from "./model.ts";
 
 /** A SubEvent for formats without ASS-style fields or override tags. */

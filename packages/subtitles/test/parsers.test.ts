@@ -1,7 +1,6 @@
 import { describe, expect, test } from "bun:test";
-import { parseAss } from "../../src/server/subtitles/parsers/ass.ts";
-import { parseSubtitles } from "../../src/server/subtitles/index.ts";
-import { cuePlainText } from "../../src/shared/protocol.ts";
+import { parseAss } from "../src/parsers/ass.ts";
+import { cuePlainText, parseSubtitles } from "../src/index.ts";
 import { enc, FANSUB_ASS } from "./fixtures.ts";
 
 const parse = (name: string, s: string) => parseSubtitles(name, enc(s));
