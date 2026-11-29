@@ -6,6 +6,7 @@
       "name": "subtitle-mirror-enlarge",
       "dependencies": {
         "@ffprobe-installer/ffprobe": "^2.1.2",
+        "@submirror/subtitles": "workspace:*",
         "ffmpeg-static": "^5.3.0",
         "qrcode": "^1.5.4",
       },
@@ -18,6 +19,9 @@
         "@types/qrcode": "^1.5.6",
         "typescript": "^7.0.2",
       },
+    },
+    "packages/subtitles": {
+      "name": "@submirror/subtitles",
     },
   },
   "packages": {
@@ -40,6 +44,8 @@
     "@ffprobe-installer/win32-ia32": ["@ffprobe-installer/win32-ia32@5.1.0", "", { "os": "win32", "cpu": "ia32" }, "sha512-5O3vOoNRxmut0/Nu9vSazTdSHasrr+zPT2B3Hm7kjmO3QVFcIfVImS6ReQnZeSy8JPJOqXts5kX5x/3KOX54XQ=="],
 
     "@ffprobe-installer/win32-x64": ["@ffprobe-installer/win32-x64@5.1.0", "", { "os": "win32", "cpu": "x64" }, "sha512-jMGYeAgkrdn4e2vvYt/qakgHRE3CPju4bn5TmdPfoAm1BlX1mY9cyMd8gf5vSzI8gH8Zq5WQAyAkmekX/8TSTg=="],
+
+    "@submirror/subtitles": ["@submirror/subtitles@workspace:packages/subtitles"],
 
     "@tauri-apps/api": ["@tauri-apps/api@2.12.5", "", {}, "sha512-G9QIMt5fzED+aS4QhVK3w1HWLKpLIwH/MnpCr9z1ugGEHnS2ORmqrLkc0uALOjRK4qXJy+4Yiw8LDl/KicC1Hg=="],
 

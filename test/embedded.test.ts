@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { FFMPEG, run } from "../src/server/embedded/bin.ts";
 import { extractTrack, isTextTrack, listSubtitleTracks } from "../src/server/embedded/index.ts";
 import { listSubtitleSources, resolveSubtitle } from "../src/server/session.ts";
-import { FANSUB_ASS } from "./subtitles/fixtures.ts";
+import { FANSUB_ASS } from "../packages/subtitles/test/fixtures.ts";
 
 const dir = mkdtempSync(join(tmpdir(), "submirror-embedded-"));
 const video = join(dir, "ep.mkv");

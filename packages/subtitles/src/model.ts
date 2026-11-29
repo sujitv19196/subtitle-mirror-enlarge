@@ -1,4 +1,4 @@
-import type { CueKind, Line } from "../../shared/protocol.ts";
+import type { CueKind, Line } from "./cue.ts";
 
 export type SubFormat = "srt" | "vtt" | "ass";
 
